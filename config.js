@@ -1,0 +1,2 @@
+export const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'https://fieldlifechemical-backend.onrender.com/api';
+export const PLACEHOLDER = import.meta.env.VITE_PLACEHOLDER_IMAGE || '/placeholder.jpg';
